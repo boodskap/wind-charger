@@ -1,0 +1,10 @@
+partdown 3
+part "Pole" {
+  bought
+  designation "1 inch steel pipe, 33.7 mm outside"
+  color "#8d949b"
+  // rough: only its upper end
+  sketch ring_plan on xy { ring = circle(d: 33.7 mm) - circle(d: 27.2 mm) }
+  ring = extrude(ring_plan, 140 mm, down: true)
+  frame head = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.159",
+ "physics": 8,
+ "about": "The wind turns the rotor. Turn the wind up and see how much power is left for a sensor.",
+ "result": "net",
+ "place": "garden",
+ "let": {
+  "area": "2 * stage_a.rotor_r * 6 * stage_a.pitch",
+  "push": "0.5 * 1.15 kg/m3 * area * wind^2 * stage_a.rotor_r * 0.24",
+  "drag": "0.0004 N·m",
+  "ke": "0.02 V·s",
+  "ohms": "17 V/A",
+  "brake": "0.5 * ke^2 / ohms",
+  "slope": "push * stage_a.rotor_r / (1.1 * max(wind, 0.1 m/s))",
+  "turn": "max(push - drag, 0 N·m) / (brake + slope)",
+  "net": "min((ke * turn / 2)^2 / ohms * 0.55, 60 mW)"
+ },
+ "design": {
+  "fixed": true,
+  "at": [
+   0,
+   0,
+   "1500 mm"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "Catch the wind",
+   "duration": "8 s",
+   "expect": [],
+   "sliders": [
+    {
+     "name": "Wind",
+     "id": "wind",
+     "range": [
+      "0 m/s",
+      "10 m/s"
+     ],
+     "value": "3 m/s",
+     "step": "0.5 m/s",
+     "shownAs": "speed (m/s)"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0,
+     "for": "1.5 s",
+     "spin": "spin",
+     "spinSpeed": "turn * 1 rad"
+    }
+   ],
+   "readouts": [
+    {
+     "name": "Into the battery (estimate)",
+     "text": "{net / 1 mW:1} mW"
+    },
+    {
+     "name": "A sensor needs",
+     "text": "0.5 mW"
+    },
+    {
+     "name": "Rotor",
+     "rpm": "spin"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "from": [
+   "25 deg",
+   "8 deg"
+  ],
+  "at": [
+   "mast",
+   0,
+   0,
+   "-20 mm"
+  ],
+  "span": "900 mm"
+ },
+ "props": {
+  "post": {
+   "shapes": [
+    {
+     "cylinder": [
+      "33.7 mm",
+      "1190 mm"
+     ]
+    }
+   ],
+   "material": "steel",
+   "color": "#9aa0a4",
+   "fixed": true,
+   "at": [
+    0,
+    0,
+    "595 mm"
+   ]
+  }
+ }
+}

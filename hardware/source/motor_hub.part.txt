@@ -1,0 +1,15 @@
+partdown 3
+part "Motor hub" {
+  material "PETG"
+  color "#2f8f8a"
+  made by print(walls: 4, infill: 100)
+  param shaft_d = 2.05 mm in 1.9..2.4 mm "Hole for the 2 mm shaft"
+  // Glued on the motor shaft. Its tongue turns in the slot of the drive cup. z = 0 is its underside
+  sketch disc_plan on xy { disc = circle(d: 18 mm) }
+  disc = extrude(disc_plan, 5 mm)
+  sketch tongue_plan on disc.top { tongue = rect(17 mm, 4.8 mm) & circle(d: 18 mm) }
+  tongue = extrude(tongue_plan, 5 mm)
+  bore = hole(disc.bottom, at: [0, 0], d: shaft_d, depth: 8.5 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(disc.bottom, at: [0, 6 mm])
+}

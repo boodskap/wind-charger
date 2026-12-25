@@ -1,0 +1,2246 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "152dc7ef-477b-581a-b591-69395588bf27") (paper "A3")
+(title_block (title "Wind charger booster") (date "2026-12-25") (rev "0.1") (company "Boodskap, MIT licence") (comment 1 "Untested prototype"))
+(lib_symbols (symbol "Connector_Generic:Conn_01x02"
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Conn_01x02"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "connector"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Conn_01x02_1_1"
+      (rectangle
+        (start -1.27 1.27)
+        (end 1.27 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (rectangle
+        (start -1.27 0.127)
+        (end 0 -0.127)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -2.413)
+        (end 0 -2.667)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 3.81)
+        (name "Pin_2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "power:GND"
+    (power)
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#PWR"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "global power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "GND_0_1"
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 -1.27)
+          (xy 1.27 -1.27)
+          (xy 0 -2.54)
+          (xy -1.27 -1.27)
+          (xy 0 -1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "GND_1_1"
+      (pin power_in line
+        (at 0 0 270)
+        (length 0)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:Polyfuse"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "F"
+      (at -2.54 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Polyfuse"
+      (at 2.54 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 1.27 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "*polyfuse* *PTC*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Polyfuse_0_1"
+      (polyline
+        (pts
+          (xy -1.524 2.54)
+          (xy -1.524 1.524)
+          (xy 1.524 -1.524)
+          (xy 1.524 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -0.762 2.54)
+        (end 0.762 -2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy 0 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Polyfuse_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Diode:1N47xxA"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1N47xxA"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+      (at 0 -4.445 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.vishay.com/docs/85816/1n4728a.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "1300mW Silicon planar power Zener diodes, DO-41"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "zener diode"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "D*DO?41*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "1N47xxA_0_1"
+      (polyline
+        (pts
+          (xy -1.27 -1.27)
+          (xy -1.27 1.27)
+          (xy -0.762 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 0)
+          (xy -1.27 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 -1.27)
+          (xy 1.27 1.27)
+          (xy -1.27 0)
+          (xy 1.27 -1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "1N47xxA_1_1"
+      (pin passive line
+        (at -3.81 0 0)
+        (length 2.54)
+        (name "K"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 3.81 0 180)
+        (length 2.54)
+        (name "A"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Diode:1N5819"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1N5819"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+      (at 0 -4.445 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "40V 1A Schottky Barrier Rectifier Diode, DO-41"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "diode Schottky"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "D*DO?41*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "1N5819_0_1"
+      (polyline
+        (pts
+          (xy -1.905 0.635)
+          (xy -1.905 1.27)
+          (xy -1.27 1.27)
+          (xy -1.27 -1.27)
+          (xy -0.635 -1.27)
+          (xy -0.635 -0.635))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 1.27)
+          (xy 1.27 -1.27)
+          (xy -1.27 0)
+          (xy 1.27 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 0)
+          (xy -1.27 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "1N5819_1_1"
+      (pin passive line
+        (at -3.81 0 0)
+        (length 2.54)
+        (name "K"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 3.81 0 180)
+        (length 2.54)
+        (name "A"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Battery_Management:BQ25570"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at -12.7 16.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "BQ25570"
+      (at 10.16 16.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "http://www.ti.com/lit/ds/symlink/bq25570.pdf"
+      (at 10.16 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "harvester solar TEG charger li-on buck"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "QFN*1EP*3.5x3.5mm*P0.5mm*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "BQ25570_0_1"
+      (rectangle
+        (start -12.7 15.24)
+        (end 12.7 -15.24)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "BQ25570_1_1"
+      (pin passive line
+        (at -15.24 12.7 0)
+        (length 2.54)
+        (name "LBOOST"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "20"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -15.24 2.54 0)
+        (length 2.54)
+        (name "VOC_SAMP"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -15.24 -2.54 0)
+        (length 2.54)
+        (name "~{EN}"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -15.24 -5.08 0)
+        (length 2.54)
+        (name "VOUT_EN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -15.24 -12.7 0)
+        (length 2.54)
+        (name "VREF_SAMP"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -2.54 17.78 270)
+        (length 2.54)
+        (name "VIN_DC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 17.78 270)
+        (length 2.54)
+        (name "VSTOR"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "19"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -17.78 90)
+        (length 2.54)
+        (name "VSS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -17.78 90)
+        (length 2.54)
+        (hide yes)
+        (name "VSS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "15"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -17.78 90)
+        (length 2.54)
+        (hide yes)
+        (name "VSS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "17"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -17.78 90)
+        (length 2.54)
+        (hide yes)
+        (name "VSS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "21"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -17.78 90)
+        (length 2.54)
+        (hide yes)
+        (name "VSS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "9"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 17.78 270)
+        (length 2.54)
+        (name "VBAT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "18"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 15.24 12.7 180)
+        (length 2.54)
+        (name "LBUCK"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "16"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 15.24 7.62 180)
+        (length 2.54)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "14"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 15.24 2.54 180)
+        (length 2.54)
+        (name "VBAT_OK"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "13"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 15.24 -2.54 180)
+        (length 2.54)
+        (name "VRDIV"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "8"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 15.24 -5.08 180)
+        (length 2.54)
+        (name "OK_HYST"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 15.24 -7.62 180)
+        (length 2.54)
+        (name "OK_PROG"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 15.24 -10.16 180)
+        (length 2.54)
+        (name "VBAT_OV"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "7"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 15.24 -12.7 180)
+        (length 2.54)
+        (name "VOUT_SET"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:L"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "L"
+      (at -1.27 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "L"
+      (at 1.905 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Inductor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "inductor choke coil reactor magnetic"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "L_0_1"
+      (arc
+        (start 0 2.54)
+        (mid 0.6323 1.905)
+        (end 0 1.27)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (arc
+        (start 0 1.27)
+        (mid 0.6323 0.635)
+        (end 0 0)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (arc
+        (start 0 0)
+        (mid 0.6323 -0.635)
+        (end 0 -1.27)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (arc
+        (start 0 -1.27)
+        (mid 0.6323 -1.905)
+        (end 0 -2.54)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "L_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:C"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0.254))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "C"
+      (at 0.635 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "C"
+      (at 0.635 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 0.9652 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "cap capacitor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "C_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "C_0_1"
+      (polyline
+        (pts
+          (xy -2.032 0.762)
+          (xy 2.032 0.762))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.032 -0.762)
+          (xy 2.032 -0.762))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "C_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 2.794)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 2.794)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:R"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "R"
+      (at 2.032 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "R"
+      (at 0 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at -1.778 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "R res resistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "R_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "R_0_1"
+      (rectangle
+        (start -1.016 -2.54)
+        (end 1.016 2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "R_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:C_Polarized"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0.254))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "C"
+      (at 0.635 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "C_Polarized"
+      (at 0.635 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 0.9652 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Polarized capacitor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "cap capacitor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "CP_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "C_Polarized_0_1"
+      (rectangle
+        (start -2.286 0.508)
+        (end 2.286 1.016)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.778 2.286)
+          (xy -0.762 2.286))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.27 2.794)
+          (xy -1.27 1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start 2.286 -0.508)
+        (end -2.286 -1.016)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline))))
+    (symbol "C_Polarized_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 2.794)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 2.794)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Transistor_FET:2N7002"
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 5.08 1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2N7002"
+      (at 5.08 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 5.08 -1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+      (at 5.08 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "N-Channel Switching MOSFET"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "2N7002_0_1"
+      (polyline
+        (pts
+          (xy 0.254 1.905)
+          (xy 0.254 -1.905))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.254 0)
+          (xy -2.54 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 2.286)
+          (xy 0.762 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 0.508)
+          (xy 0.762 -0.508))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 -1.27)
+          (xy 0.762 -2.286))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 -1.778)
+          (xy 3.302 -1.778)
+          (xy 3.302 1.778)
+          (xy 0.762 1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.016 0)
+          (xy 2.032 0.381)
+          (xy 2.032 -0.381)
+          (xy 1.016 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (circle
+        (center 1.651 0)
+        (radius 2.794)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.54 2.54)
+          (xy 2.54 1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 2.54 1.778)
+        (radius 0.254)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (circle
+        (center 2.54 -1.778)
+        (radius 0.254)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (polyline
+        (pts
+          (xy 2.54 -2.54)
+          (xy 2.54 0)
+          (xy 0.762 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.921 0.381)
+          (xy 3.683 0.381))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 3.302 0.381)
+          (xy 2.921 -0.254)
+          (xy 3.683 -0.254)
+          (xy 3.302 0.381))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "2N7002_1_1"
+      (pin input line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "G"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "D"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Transistor_FET:AO3401A"
+    (pin_names
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 5.08 1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "AO3401A"
+      (at 5.08 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 5.08 -1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+      (at 5.08 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "P-Channel MOSFET"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "SOT?23*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "AO3401A_0_1"
+      (polyline
+        (pts
+          (xy 0.254 1.905)
+          (xy 0.254 -1.905))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.254 0)
+          (xy -2.54 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 2.286)
+          (xy 0.762 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 1.778)
+          (xy 3.302 1.778)
+          (xy 3.302 -1.778)
+          (xy 0.762 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 0.508)
+          (xy 0.762 -0.508))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.762 -1.27)
+          (xy 0.762 -2.286))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 1.651 0)
+        (radius 2.794)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.286 0)
+          (xy 1.27 0.381)
+          (xy 1.27 -0.381)
+          (xy 2.286 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (polyline
+        (pts
+          (xy 2.54 2.54)
+          (xy 2.54 1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 2.54 1.778)
+        (radius 0.254)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (circle
+        (center 2.54 -1.778)
+        (radius 0.254)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (polyline
+        (pts
+          (xy 2.54 -2.54)
+          (xy 2.54 0)
+          (xy 0.762 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.794 -0.508)
+          (xy 2.921 -0.381)
+          (xy 3.683 -0.381)
+          (xy 3.81 -0.254))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 3.302 -0.381)
+          (xy 2.921 0.254)
+          (xy 3.683 0.254)
+          (xy 3.302 -0.381))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "AO3401A_1_1"
+      (pin input line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "G"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "D"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Connector_Generic:Conn_01x04"
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Conn_01x04"
+      (at 0 -7.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "connector"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Conn_01x04_1_1"
+      (rectangle
+        (start -1.27 3.81)
+        (end 1.27 -6.35)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (rectangle
+        (start -1.27 2.667)
+        (end 0 2.413)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 0.127)
+        (end 0 -0.127)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -2.413)
+        (end 0 -2.667)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -4.953)
+        (end 0 -5.207)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 2.54 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 3.81)
+        (name "Pin_3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -5.08 0)
+        (length 3.81)
+        (name "Pin_4"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "power:PWR_FLAG"
+    (power)
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#FLG"
+      (at 0 1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "PWR_FLAG"
+      (at 0 3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Special symbol for telling ERC where power comes from"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "flag power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "PWR_FLAG_0_0"
+      (pin power_out line
+        (at 0 0 90)
+        (length 0)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "PWR_FLAG_0_1"
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 1.27)
+          (xy -1.016 1.905)
+          (xy 0 2.54)
+          (xy 1.016 1.905)
+          (xy 0 1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (embedded_fonts no)))
+(rectangle (start 15.24 25.40) (end 137.16 76.20) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "064fee71-bc84-5ca1-9969-ea6beffc0c75"))
+(text "Motor input, protected against a storm" (exclude_from_sim no) (at 16.74 24.40 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "4c47deda-09fa-5fde-970f-0fcc7195725f"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 43.18 53.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "89759509-acb0-541a-99c5-6f92e8547eb2")
+  (property "Reference" "J1" (at 43.18 49.34 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MOTOR" (at 43.18 60.28 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "boodskap:Wires_1x02_P2.54mm" (at 43.18 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 43.18 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "2 holes for soldered wires" (at 43.18 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "" (at 43.18 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "J1") (unit 1)))))
+(wire (pts (xy 38.10 53.34) (xy 35.56 53.34)) (stroke (width 0) (type default)) (uuid "e3ed170e-5e40-5064-b4b9-e819dd4afebb"))
+(label "MOTOR_PWR" (at 35.56 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "40abe7a0-4baa-5e5d-9fad-f8d49c6788cb"))
+(wire (pts (xy 38.10 55.88) (xy 35.56 55.88)) (stroke (width 0) (type default)) (uuid "fe4ea2dd-12e5-520f-b1bc-c9e3a3eb795f"))
+(symbol (lib_id "power:GND") (at 35.56 55.88 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "ac7b7ddf-89ac-57e8-8469-4ee920638d91")
+  (property "Reference" "#PWR001" (at 35.56 50.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 30.56 55.88 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR001") (unit 1)))))
+(symbol (lib_id "Device:Polyfuse") (at 58.42 53.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dc2bc070-62b0-5101-8abe-bc706a529ee1")
+  (property "Reference" "F1" (at 64.02 51.74 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "0.14A 60V" (at 67.62 54.54 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Fuse:Fuse_1812_4532Metric" (at 58.42 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 58.42 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resettable fuse, 0.14 A hold, 60 V, 1812" (at 58.42 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "MF-MSMF014-2" (at 58.42 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "F1") (unit 1)))))
+(wire (pts (xy 58.42 49.53) (xy 58.42 46.99)) (stroke (width 0) (type default)) (uuid "4b07da3d-96d2-50e7-8a69-f8ba162b7b20"))
+(label "MOTOR_PWR" (at 58.42 46.99 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "114799eb-9eb0-57b8-9e41-be239a3d12d9"))
+(wire (pts (xy 58.42 57.15) (xy 58.42 59.69)) (stroke (width 0) (type default)) (uuid "50b0a092-debe-5fbf-bb97-af5868803bbb"))
+(label "WIND" (at 58.42 59.69 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "59d59475-4ad0-51cb-8211-681d78f301b5"))
+(symbol (lib_id "Diode:1N47xxA") (at 88.90 53.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "07e58d1a-742f-5f6f-a95d-28a3bb5efea0")
+  (property "Reference" "D1" (at 88.90 49.34 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "4.3V 3W" (at 88.90 57.74 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Diode_SMD:D_SMB" (at 88.90 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 88.90 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Zener diode 4.3 V 3 W, SMB" (at 88.90 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1SMB5916BT3G" (at 88.90 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "D1") (unit 1)))))
+(wire (pts (xy 85.09 53.34) (xy 82.55 53.34)) (stroke (width 0) (type default)) (uuid "25842cab-572b-5aaa-8074-b04d614cd07d"))
+(label "WIND" (at 82.55 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fb367f4e-9620-55c8-947e-43d2802fb5cb"))
+(wire (pts (xy 92.71 53.34) (xy 95.25 53.34)) (stroke (width 0) (type default)) (uuid "11f9e5d9-4647-5b94-8062-4688a28cf51d"))
+(symbol (lib_id "power:GND") (at 95.25 53.34 90) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "bbdd0e1b-f9bd-5d52-9db8-280d4e388ad7")
+  (property "Reference" "#PWR002" (at 95.25 48.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 100.25 53.34 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR002") (unit 1)))))
+(symbol (lib_id "Diode:1N5819") (at 119.38 53.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d4e25230-7ee4-585e-8f5a-fc5a05711bf4")
+  (property "Reference" "D2" (at 119.38 49.34 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "B5819W" (at 119.38 57.74 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Diode_SMD:D_SOD-123" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Schottky diode, SOD-123, in case the motor is wired backwards" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "B5819W" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "D2") (unit 1)))))
+(wire (pts (xy 115.57 53.34) (xy 113.03 53.34)) (stroke (width 0) (type default)) (uuid "08bd4370-8afb-53e3-af4d-7b14a307ac82"))
+(label "WIND" (at 113.03 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "661f5c0b-34fc-5a3a-9c68-9f7ff965f0dc"))
+(wire (pts (xy 123.19 53.34) (xy 125.73 53.34)) (stroke (width 0) (type default)) (uuid "4e7de949-5e91-5017-b623-bf46af1f4820"))
+(symbol (lib_id "power:GND") (at 125.73 53.34 90) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "64fae03f-793a-5be8-a317-bc7cbe043476")
+  (property "Reference" "#PWR003" (at 125.73 48.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 130.73 53.34 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR003") (unit 1)))))
+(rectangle (start 144.78 25.40) (end 281.94 99.06) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "d2c620a9-742b-584b-bde5-b68fcf7cb7fd"))
+(text "Booster, takes half the motor's open voltage" (exclude_from_sim no) (at 146.28 24.40 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "557a0483-5fe4-52ed-8044-b41a46c77553"))
+(symbol (lib_id "Battery_Management:BQ25570") (at 175.26 63.50 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e3867a8b-b8c8-532c-afea-52e83212e7f1")
+  (property "Reference" "U1" (at 175.26 41.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "BQ25570" (at 175.26 85.68 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm" (at 175.26 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 175.26 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Energy harvesting booster, QFN-20" (at 175.26 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "BQ25570RGRR" (at 175.26 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "U1") (unit 1)))))
+(wire (pts (xy 160.02 50.80) (xy 157.48 50.80)) (stroke (width 0) (type default)) (uuid "2ca2bc02-0f90-5bac-9922-0711ec53c950"))
+(label "COIL" (at 157.48 50.80 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "80b35734-860d-5b42-a80e-4a893c902350"))
+(wire (pts (xy 160.02 60.96) (xy 149.86 60.96)) (stroke (width 0) (type default)) (uuid "76a5ebee-1057-55f4-8629-ef57807acd0d"))
+(symbol (lib_id "power:GND") (at 149.86 60.96 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e6675715-d41c-54ad-93b2-20c7f6044e67")
+  (property "Reference" "#PWR004" (at 149.86 55.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 144.86 60.96 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR004") (unit 1)))))
+(wire (pts (xy 160.02 66.04) (xy 149.86 66.04)) (stroke (width 0) (type default)) (uuid "4c325bc4-0a02-5ba5-82c3-e43fc8f59d04"))
+(symbol (lib_id "power:GND") (at 149.86 66.04 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8bb10269-5f0b-58a9-abaa-391acea6caf5")
+  (property "Reference" "#PWR005" (at 149.86 61.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 144.86 66.04 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR005") (unit 1)))))
+(wire (pts (xy 160.02 68.58) (xy 149.86 68.58)) (stroke (width 0) (type default)) (uuid "690d5b34-f542-50d2-bcbe-a18d0e6d6edc"))
+(symbol (lib_id "power:GND") (at 149.86 68.58 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "098de61f-9189-5c85-ba90-3e4cf5480179")
+  (property "Reference" "#PWR006" (at 149.86 63.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 144.86 68.58 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR006") (unit 1)))))
+(wire (pts (xy 160.02 76.20) (xy 157.48 76.20)) (stroke (width 0) (type default)) (uuid "c441e947-9878-5774-a8ca-de51ff0f1289"))
+(label "VREF" (at 157.48 76.20 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a13a13d0-9223-5388-8c34-c5b9fd676013"))
+(wire (pts (xy 172.72 45.72) (xy 172.72 43.18)) (stroke (width 0) (type default)) (uuid "526c1a88-99a3-5295-90df-f729f557a8e3"))
+(label "WIND" (at 172.72 43.18 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a246d41f-3549-5d7f-a1a8-25e7b68a0a9d"))
+(wire (pts (xy 175.26 45.72) (xy 175.26 43.18)) (stroke (width 0) (type default)) (uuid "943cf33e-36c7-51b3-88f4-815490ae96db"))
+(label "VSTOR" (at 175.26 43.18 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4f7af9b6-3a6e-5352-8b8e-e7224699655d"))
+(wire (pts (xy 175.26 81.28) (xy 175.26 83.82)) (stroke (width 0) (type default)) (uuid "0f97afc8-568e-58fe-8761-33cca36d0853"))
+(symbol (lib_id "power:GND") (at 175.26 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "dbe4fc20-3879-5ea6-a328-96d6fe57ce02")
+  (property "Reference" "#PWR007" (at 175.26 78.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 175.26 88.02 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR007") (unit 1)))))
+(wire (pts (xy 177.80 45.72) (xy 177.80 43.18)) (stroke (width 0) (type default)) (uuid "1a25e791-c472-58f5-bac9-af6bee1c1b46"))
+(label "STORE" (at 177.80 43.18 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8cf301ad-f354-557b-b045-2d6497cf3223"))
+(no_connect (at 190.50 50.80) (uuid "4f232219-55ae-5c9c-80bc-b86accde553a"))
+(no_connect (at 190.50 55.88) (uuid "73df31f0-c499-53d0-9535-084f65097218"))
+(wire (pts (xy 190.50 60.96) (xy 193.04 60.96)) (stroke (width 0) (type default)) (uuid "07d0149f-25eb-5bb6-8db9-ba1fd4d45b07"))
+(label "FULL" (at 193.04 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "843a82e0-ffb8-5767-b16c-71afc6850d55"))
+(wire (pts (xy 190.50 66.04) (xy 193.04 66.04)) (stroke (width 0) (type default)) (uuid "5b5e6400-f264-5252-bba8-5f6534765aba"))
+(label "VRDIV" (at 193.04 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "924e4384-41af-5838-a8cf-e86efbb9b679"))
+(wire (pts (xy 190.50 68.58) (xy 193.04 68.58)) (stroke (width 0) (type default)) (uuid "fc4145ad-bb85-5ca6-85e2-8ddce029913a"))
+(label "OK_HIGH" (at 193.04 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "247f935e-bf88-55bd-ae00-352cafb6fa2f"))
+(wire (pts (xy 190.50 71.12) (xy 193.04 71.12)) (stroke (width 0) (type default)) (uuid "09525b2a-1bf4-5905-a859-935cc98b3c4b"))
+(label "OK_LOW" (at 193.04 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a1e32870-2d19-573d-96aa-f38d35c37999"))
+(wire (pts (xy 190.50 73.66) (xy 193.04 73.66)) (stroke (width 0) (type default)) (uuid "b2714aa0-d157-5b98-bd5d-cafa754a6d76"))
+(label "OV_SET" (at 193.04 73.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "74b41f06-485b-5189-a347-86ebb3b27fb9"))
+(wire (pts (xy 190.50 76.20) (xy 200.66 76.20)) (stroke (width 0) (type default)) (uuid "03e3e6a1-1d55-59f6-aa77-33e2f7a8ba26"))
+(symbol (lib_id "power:GND") (at 200.66 76.20 90) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f997327b-fc84-5981-8df3-1758faa4c680")
+  (property "Reference" "#PWR008" (at 200.66 71.20 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 205.66 76.20 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR008") (unit 1)))))
+(symbol (lib_id "Device:L") (at 210.82 63.50 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4efb4e2f-4db9-5591-9fbe-bb75d8fff716")
+  (property "Reference" "L1" (at 216.42 61.90 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "22uH" (at 218.02 64.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Inductor_SMD:L_Bourns-SRN4018" (at 210.82 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 210.82 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Coil 22 uH, 4 x 4 mm, more than 0.3 A" (at 210.82 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "SRN4018-220M" (at 210.82 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "L1") (unit 1)))))
+(wire (pts (xy 210.82 59.69) (xy 210.82 57.15)) (stroke (width 0) (type default)) (uuid "162bca7a-6ca9-5c6b-9568-c8a2e7af05c4"))
+(label "WIND" (at 210.82 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c1f7773d-c0ce-530d-813d-520b21b841ce"))
+(wire (pts (xy 210.82 67.31) (xy 210.82 69.85)) (stroke (width 0) (type default)) (uuid "fefa57e4-2375-5534-8c75-6c0ebb3018bc"))
+(label "COIL" (at 210.82 69.85 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f3f36e71-43a2-5c09-bdfe-58ffaadda5e1"))
+(symbol (lib_id "Device:C") (at 223.52 63.50 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "907cf7c0-0543-5b97-a878-87a4fb2ceb96")
+  (property "Reference" "C1" (at 229.12 61.90 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "10uF" (at 230.72 64.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 223.52 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.52 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 10uF, X7R 10 V, 0805" (at 223.52 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "10uF X7R 10 V 0805" (at 223.52 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "C1") (unit 1)))))
+(wire (pts (xy 223.52 59.69) (xy 223.52 57.15)) (stroke (width 0) (type default)) (uuid "88e3140a-0472-55a7-a204-1bde702d86e9"))
+(label "WIND" (at 223.52 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8eabb183-952e-5dcb-b110-e569b91ce705"))
+(wire (pts (xy 223.52 67.31) (xy 223.52 69.85)) (stroke (width 0) (type default)) (uuid "b588b18d-bb3b-5256-a477-2dbf809fcb51"))
+(symbol (lib_id "power:GND") (at 223.52 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "2a6a1d39-c247-58be-b329-bd57fbf1170f")
+  (property "Reference" "#PWR009" (at 223.52 64.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 223.52 74.05 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR009") (unit 1)))))
+(symbol (lib_id "Device:C") (at 238.76 63.50 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d2483b54-adaf-579c-81d6-e17cdc9f4569")
+  (property "Reference" "C2" (at 244.36 61.90 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "10nF" (at 245.96 64.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 238.76 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 238.76 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 10nF, C0G or X7R 25 V, 0805" (at 238.76 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "10nF C0G or X7R 25 V 0805" (at 238.76 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "C2") (unit 1)))))
+(wire (pts (xy 238.76 59.69) (xy 238.76 57.15)) (stroke (width 0) (type default)) (uuid "1afb4c1d-895d-54b4-925a-a9274114f3dc"))
+(label "VREF" (at 238.76 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e9027dea-403e-5d69-bdea-f413653fc067"))
+(wire (pts (xy 238.76 67.31) (xy 238.76 69.85)) (stroke (width 0) (type default)) (uuid "0f334a17-5274-51d3-99bd-35d6d8a1b86e"))
+(symbol (lib_id "power:GND") (at 238.76 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "7c2154b0-436d-533e-90dc-e0b670080d6c")
+  (property "Reference" "#PWR010" (at 238.76 64.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 238.76 74.05 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR010") (unit 1)))))
+(symbol (lib_id "Device:C") (at 251.46 63.50 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a1549cda-f52d-5f6a-9dbd-feb0d91f357b")
+  (property "Reference" "C3" (at 257.06 61.90 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100nF" (at 259.06 64.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 251.46 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 251.46 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 100nF, X7R 16 V, 0603" (at 251.46 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "100nF X7R 16 V 0603" (at 251.46 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "C3") (unit 1)))))
+(wire (pts (xy 251.46 59.69) (xy 251.46 57.15)) (stroke (width 0) (type default)) (uuid "df688667-22fe-5ee2-b990-b4a0df4152aa"))
+(label "VSTOR" (at 251.46 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "180eb52d-8375-5007-ab23-333dca47ccd8"))
+(wire (pts (xy 251.46 67.31) (xy 251.46 69.85)) (stroke (width 0) (type default)) (uuid "3559374d-6a69-5ddb-ab5f-32915ce07881"))
+(symbol (lib_id "power:GND") (at 251.46 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "fe0c4a99-e23e-5960-8e92-e60837b80412")
+  (property "Reference" "#PWR011" (at 251.46 64.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 251.46 74.05 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR011") (unit 1)))))
+(symbol (lib_id "Device:C") (at 269.24 63.50 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6cf122ac-a139-5d62-b8e0-862f0046c7eb")
+  (property "Reference" "C4" (at 274.84 61.90 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "10uF" (at 276.44 64.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 269.24 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 269.24 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 10uF, X7R 10 V, 0805" (at 269.24 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "10uF X7R 10 V 0805" (at 269.24 63.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "C4") (unit 1)))))
+(wire (pts (xy 269.24 59.69) (xy 269.24 57.15)) (stroke (width 0) (type default)) (uuid "086d713f-3cc5-5872-aed8-2a0107cb9147"))
+(label "VSTOR" (at 269.24 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d18b8566-2f58-5905-b563-abbd486e7b6a"))
+(wire (pts (xy 269.24 67.31) (xy 269.24 69.85)) (stroke (width 0) (type default)) (uuid "e7606441-7643-57d2-aaa5-44ce47cbbfd4"))
+(symbol (lib_id "power:GND") (at 269.24 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "d0bd61f3-4e91-5f32-aa5a-fcaf27a5509b")
+  (property "Reference" "#PWR012" (at 269.24 64.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 269.24 74.05 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR012") (unit 1)))))
+(rectangle (start 289.56 25.40) (end 373.38 76.20) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "c8819c93-de80-554d-b4bc-76d5e19dee8b"))
+(text "Start and stop voltages" (exclude_from_sim no) (at 291.06 24.40 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "9caa377e-96e0-5117-bc4c-c5758fd89e73"))
+(symbol (lib_id "Device:R") (at 297.18 50.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f4399b1e-6a3c-5f73-89ba-19285db23a31")
+  (property "Reference" "R1" (at 302.78 49.20 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "4.53M" (at 304.78 52.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 297.18 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 297.18 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 4.53M, 0805" (at 297.18 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "4.53M 1% 0805" (at 297.18 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R1") (unit 1)))))
+(wire (pts (xy 297.18 46.99) (xy 297.18 44.45)) (stroke (width 0) (type default)) (uuid "9638a776-5791-5b74-b072-a922cbbd0b56"))
+(label "OV_SET" (at 297.18 44.45 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "27c9aeab-96c7-50fc-a252-73fd2a72533c"))
+(wire (pts (xy 297.18 54.61) (xy 297.18 57.15)) (stroke (width 0) (type default)) (uuid "ce63cef5-2acc-5d95-9234-beb04fcc7198"))
+(symbol (lib_id "power:GND") (at 297.18 57.15 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8b8986fd-9440-5a1e-8e74-2b6e2091a985")
+  (property "Reference" "#PWR013" (at 297.18 52.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 297.18 61.35 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR013") (unit 1)))))
+(symbol (lib_id "Device:R") (at 312.42 50.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cbdbbf53-7f6d-5ccc-a532-60f9d27b6daf")
+  (property "Reference" "R2" (at 318.02 49.20 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "8.25M" (at 320.02 52.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 312.42 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 312.42 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 8.25M, 0805" (at 312.42 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "8.25M 1% 0805" (at 312.42 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R2") (unit 1)))))
+(wire (pts (xy 312.42 46.99) (xy 312.42 44.45)) (stroke (width 0) (type default)) (uuid "c381aa4e-21b9-5987-9d33-3d1677257e66"))
+(label "VRDIV" (at 312.42 44.45 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "15ab27ec-a7e2-577a-b01e-84b9048a72f1"))
+(wire (pts (xy 312.42 54.61) (xy 312.42 57.15)) (stroke (width 0) (type default)) (uuid "1bbfa653-5ee9-5370-ad02-ed84345e9e0e"))
+(label "OV_SET" (at 312.42 57.15 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a5205cf6-3b8e-5d8f-bac6-338edc1d87ec"))
+(symbol (lib_id "Device:R") (at 327.66 50.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cd37706d-babf-5bfb-8617-ca8a39a7257d")
+  (property "Reference" "R3" (at 333.26 49.20 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "845k" (at 334.86 52.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 327.66 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 327.66 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 845k, 0805" (at 327.66 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "845k 1% 0805" (at 327.66 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R3") (unit 1)))))
+(wire (pts (xy 327.66 46.99) (xy 327.66 44.45)) (stroke (width 0) (type default)) (uuid "1e6ebdd8-e07a-5784-a5a2-4bf83e14cc1d"))
+(label "VRDIV" (at 327.66 44.45 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ce5e8d14-feef-57ca-8dce-e1c1147cceec"))
+(wire (pts (xy 327.66 54.61) (xy 327.66 57.15)) (stroke (width 0) (type default)) (uuid "a6edaa39-dfa2-55a3-9015-a5fb169ccc2d"))
+(label "OK_HIGH" (at 327.66 57.15 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5faad5e0-77bc-59cf-8791-391f95cf4639"))
+(symbol (lib_id "Device:R") (at 342.90 50.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4478ff82-d083-5961-8edc-45425dc042f0")
+  (property "Reference" "R4" (at 348.50 49.20 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "8.87M" (at 350.50 52.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 342.90 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 342.90 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 8.87M, 0805" (at 342.90 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "8.87M 1% 0805" (at 342.90 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R4") (unit 1)))))
+(wire (pts (xy 342.90 46.99) (xy 342.90 44.45)) (stroke (width 0) (type default)) (uuid "72fd6237-81c9-5258-a845-8539558371ee"))
+(label "OK_HIGH" (at 342.90 44.45 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "44a09ff7-4a3a-5682-909a-d972e2a4e47a"))
+(wire (pts (xy 342.90 54.61) (xy 342.90 57.15)) (stroke (width 0) (type default)) (uuid "76aa3ec7-c7d5-5975-9ae5-22e4e308115e"))
+(label "OK_LOW" (at 342.90 57.15 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "55dc929a-011c-5e96-b110-84f10e36c447"))
+(symbol (lib_id "Device:R") (at 358.14 50.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "22edb35b-f1f9-5580-a637-75cf9861aaf5")
+  (property "Reference" "R5" (at 363.74 49.20 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "3.24M" (at 365.74 52.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 358.14 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 358.14 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 3.24M, 0805" (at 358.14 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "3.24M 1% 0805" (at 358.14 50.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R5") (unit 1)))))
+(wire (pts (xy 358.14 46.99) (xy 358.14 44.45)) (stroke (width 0) (type default)) (uuid "46cafabe-13bc-5840-838d-87bd5193cac2"))
+(label "OK_LOW" (at 358.14 44.45 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8d4c41d6-af4f-596c-a00f-9b6240b6bad0"))
+(wire (pts (xy 358.14 54.61) (xy 358.14 57.15)) (stroke (width 0) (type default)) (uuid "9b254339-da8a-5379-9dc8-f872c527e156"))
+(symbol (lib_id "power:GND") (at 358.14 57.15 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "5a87bf9a-111f-5c77-96ea-dfe45111244c")
+  (property "Reference" "#PWR014" (at 358.14 52.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 358.14 61.35 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR014") (unit 1)))))
+(rectangle (start 15.24 106.68) (end 91.44 157.48) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "bb25a2b7-51ac-5def-af0a-095b96722199"))
+(text "Store: two supercapacitors in a row" (exclude_from_sim no) (at 16.74 105.68 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "ead4b6f7-f962-5f7f-92ae-192fb3335a30"))
+(symbol (lib_id "Device:C_Polarized") (at 22.86 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "39580c34-1322-56ab-827c-1ffcd80085ec")
+  (property "Reference" "C6" (at 28.46 130.48 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "0.47F 2.7V" (at 32.46 133.28 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm" (at 22.86 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 22.86 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Supercapacitor 0.47 F 2.7 V, 8 mm across, at most 13.5 mm tall" (at 22.86 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "0.47 F 2.7 V, 8 mm, legs 3.5 mm" (at 22.86 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "C6") (unit 1)))))
+(wire (pts (xy 22.86 128.27) (xy 22.86 125.73)) (stroke (width 0) (type default)) (uuid "c7a98f3c-edbb-5809-8db1-07b1dff453b8"))
+(label "STORE" (at 22.86 125.73 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "560526ab-9b59-50bc-837e-0528aa180b05"))
+(wire (pts (xy 22.86 135.89) (xy 22.86 138.43)) (stroke (width 0) (type default)) (uuid "2d82cd8c-6507-5a91-a10e-2da118e3a351"))
+(label "MIDDLE" (at 22.86 138.43 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1dd94e1a-9ab4-51b5-8609-d860a07e6261"))
+(symbol (lib_id "Device:C_Polarized") (at 45.72 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e54808bd-2f5d-5a39-94ce-c0db08443681")
+  (property "Reference" "C7" (at 51.32 130.48 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "0.47F 2.7V" (at 55.32 133.28 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm" (at 45.72 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 45.72 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Supercapacitor 0.47 F 2.7 V, 8 mm across, at most 13.5 mm tall" (at 45.72 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "0.47 F 2.7 V, 8 mm, legs 3.5 mm" (at 45.72 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "C7") (unit 1)))))
+(wire (pts (xy 45.72 128.27) (xy 45.72 125.73)) (stroke (width 0) (type default)) (uuid "815d2a43-870e-5000-a028-af842184fc80"))
+(label "MIDDLE" (at 45.72 125.73 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cdeb1d81-f9bf-5b54-a4ce-f5fe9b2f2e72"))
+(wire (pts (xy 45.72 135.89) (xy 45.72 138.43)) (stroke (width 0) (type default)) (uuid "f2645cc6-48bb-5519-b742-97defc79d55e"))
+(symbol (lib_id "power:GND") (at 45.72 138.43 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "415e5304-e2d0-56b4-bb20-014143db3ec8")
+  (property "Reference" "#PWR015" (at 45.72 133.43 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 45.72 142.63 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR015") (unit 1)))))
+(symbol (lib_id "Device:R") (at 66.04 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e23e2e3-6182-5b93-90f9-6582cb7a568b")
+  (property "Reference" "R6" (at 71.64 130.48 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1M" (at 72.44 133.28 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 66.04 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 66.04 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 1M, 0805" (at 66.04 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1M 1% 0805" (at 66.04 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R6") (unit 1)))))
+(wire (pts (xy 66.04 128.27) (xy 66.04 125.73)) (stroke (width 0) (type default)) (uuid "522c2606-cdf5-5d78-9c35-6d605b7ea7f0"))
+(label "STORE" (at 66.04 125.73 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3ffc43cb-84c0-5cc5-a2b5-231e106eb73b"))
+(wire (pts (xy 66.04 135.89) (xy 66.04 138.43)) (stroke (width 0) (type default)) (uuid "b68e8030-1794-5f40-9e19-b315e67c2580"))
+(label "MIDDLE" (at 66.04 138.43 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f26d46c0-ffcf-5440-8223-97b65a91a78d"))
+(symbol (lib_id "Device:R") (at 78.74 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "47797d36-a1c5-5010-a2a7-137052853d59")
+  (property "Reference" "R7" (at 84.34 130.48 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1M" (at 85.14 133.28 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 78.74 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 78.74 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 1M, 0805" (at 78.74 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1M 1% 0805" (at 78.74 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R7") (unit 1)))))
+(wire (pts (xy 78.74 128.27) (xy 78.74 125.73)) (stroke (width 0) (type default)) (uuid "248eee08-9506-5f9e-a07a-c88d93ac27eb"))
+(label "MIDDLE" (at 78.74 125.73 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d792abf3-25ba-52ad-b9f2-64f98717fb0b"))
+(wire (pts (xy 78.74 135.89) (xy 78.74 138.43)) (stroke (width 0) (type default)) (uuid "7a73c44b-fa6e-5c07-951b-f3c6526acdcf"))
+(symbol (lib_id "power:GND") (at 78.74 138.43 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "126f1ac8-bb31-5aad-bc3b-c94c0c331eb3")
+  (property "Reference" "#PWR016" (at 78.74 133.43 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 78.74 142.63 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR016") (unit 1)))))
+(rectangle (start 99.06 106.68) (end 312.42 162.56) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "5e8a7060-a2c1-515e-83e0-14fd34bcb858"))
+(text "Switch and output to the sensor's SOLAR socket" (exclude_from_sim no) (at 100.56 105.68 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "11140d3f-e82a-5c7b-bb66-2c4dd602946d"))
+(symbol (lib_id "Transistor_FET:2N7002") (at 119.38 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "67597b50-188a-525e-abae-6962be9bb7ff")
+  (property "Reference" "Q2" (at 124.98 135.56 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "2N7002" (at 127.38 138.36 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 119.38 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 119.38 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "N-channel MOSFET, SOT-23" (at 119.38 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "2N7002" (at 119.38 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "Q2") (unit 1)))))
+(wire (pts (xy 114.30 137.16) (xy 111.76 137.16)) (stroke (width 0) (type default)) (uuid "6f9f6453-2bf4-53a6-a678-e1acbf6ea4a1"))
+(label "FULL" (at 111.76 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "63c36b4e-99f1-517c-87b1-80878b452ca0"))
+(wire (pts (xy 121.92 132.08) (xy 121.92 129.54)) (stroke (width 0) (type default)) (uuid "26048545-7fd9-56a0-a550-6b31ffe9c019"))
+(label "GATE" (at 121.92 129.54 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "483eb289-1e48-5cae-b421-430c1ea503d1"))
+(wire (pts (xy 121.92 142.24) (xy 121.92 144.78)) (stroke (width 0) (type default)) (uuid "3ee5cf03-1395-5d31-b209-99a65b6116fd"))
+(symbol (lib_id "power:GND") (at 121.92 144.78 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e119b248-79fa-5b3b-88ca-cfa094d2b5cf")
+  (property "Reference" "#PWR017" (at 121.92 139.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 121.92 148.98 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR017") (unit 1)))))
+(symbol (lib_id "Device:R") (at 137.16 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9902b514-afce-5bde-ad42-f8929b00e53e")
+  (property "Reference" "R8" (at 142.76 135.56 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1M" (at 143.56 138.36 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 137.16 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 137.16 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 1M, 0805" (at 137.16 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1M 1% 0805" (at 137.16 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "R8") (unit 1)))))
+(wire (pts (xy 137.16 133.35) (xy 137.16 130.81)) (stroke (width 0) (type default)) (uuid "9b4de007-647a-519a-a592-a0624d8be436"))
+(label "VSTOR" (at 137.16 130.81 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bb25b85c-ee97-56bc-8a5c-f582650dc3d1"))
+(wire (pts (xy 137.16 140.97) (xy 137.16 143.51)) (stroke (width 0) (type default)) (uuid "2ce0a56f-2faf-573c-8cff-a749905097bf"))
+(label "GATE" (at 137.16 143.51 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ef336465-a279-5bc1-b4d6-ffbe78f6afc6"))
+(symbol (lib_id "Transistor_FET:AO3401A") (at 160.02 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a464ba66-66b3-5c14-8e75-adc134774b4f")
+  (property "Reference" "Q1" (at 165.62 135.56 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "AO3401A" (at 168.42 138.36 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 160.02 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 160.02 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "P-channel MOSFET, SOT-23" (at 160.02 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "AO3401A" (at 160.02 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "Q1") (unit 1)))))
+(wire (pts (xy 154.94 137.16) (xy 152.40 137.16)) (stroke (width 0) (type default)) (uuid "a0d58741-e84d-5e43-bc15-6fcb9bd6b5d8"))
+(label "GATE" (at 152.40 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cbcda77b-0171-5091-b5e2-b17e0270a2d9"))
+(wire (pts (xy 162.56 132.08) (xy 162.56 129.54)) (stroke (width 0) (type default)) (uuid "866308a5-938c-5a97-a414-8503992eb9d5"))
+(label "BURST_PWR" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "783ca752-fa18-54cc-b523-7a0aaa709b9f"))
+(wire (pts (xy 162.56 142.24) (xy 162.56 144.78)) (stroke (width 0) (type default)) (uuid "f3a80fe2-f2bb-5eb7-abde-cf0170d7d821"))
+(label "VSTOR" (at 162.56 144.78 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2733725e-de09-5051-95fe-fe817db14a43"))
+(symbol (lib_id "Diode:1N5819") (at 195.58 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "300e0264-c50f-5b09-a7ab-bdac9dda12fe")
+  (property "Reference" "D3" (at 195.58 133.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "SS14" (at 195.58 141.56 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Diode_SMD:D_SMA" (at 195.58 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 195.58 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Schottky diode 40 V 1 A, SMA" (at 195.58 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "SS14" (at 195.58 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "D3") (unit 1)))))
+(wire (pts (xy 191.77 137.16) (xy 189.23 137.16)) (stroke (width 0) (type default)) (uuid "35192113-db9d-5ada-b14d-a48064537682"))
+(label "OUT_PWR" (at 189.23 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f0c6e0c4-1fff-5661-8634-d2a75699658a"))
+(wire (pts (xy 199.39 137.16) (xy 201.93 137.16)) (stroke (width 0) (type default)) (uuid "43ec20a5-f640-5307-bf80-fc3e0301aa8d"))
+(label "BURST_PWR" (at 201.93 137.16 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "13f41148-ee15-51ef-8774-0f5d8e310c46"))
+(symbol (lib_id "Diode:1N5819") (at 236.22 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e058aa25-cf12-59bb-946b-73522b8d7800")
+  (property "Reference" "D4" (at 236.22 133.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "SS14" (at 236.22 141.56 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Diode_SMD:D_SMA" (at 236.22 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 236.22 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Schottky diode 40 V 1 A, SMA" (at 236.22 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "SS14" (at 236.22 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "D4") (unit 1)))))
+(wire (pts (xy 232.41 137.16) (xy 229.87 137.16)) (stroke (width 0) (type default)) (uuid "c58c8de3-c0e3-5568-9f46-db305dc1798d"))
+(label "OUT_PWR" (at 229.87 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ffee24ee-4d18-5e85-8820-4e8208e31b05"))
+(wire (pts (xy 240.03 137.16) (xy 242.57 137.16)) (stroke (width 0) (type default)) (uuid "46abe88b-3d83-57c4-aac9-0c0c2ef0103b"))
+(label "PANEL+" (at 242.57 137.16 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d2d128be-d316-59a8-85b8-d435518e36d8"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 271.78 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4eadcbcf-ec47-5929-94fa-f9b9fe640980")
+  (property "Reference" "J2" (at 271.78 133.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "PANEL" (at 271.78 144.10 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical" (at 271.78 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 271.78 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "JST XH socket, 2 pins, upright" (at 271.78 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "B2B-XH-A" (at 271.78 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "J2") (unit 1)))))
+(wire (pts (xy 266.70 137.16) (xy 264.16 137.16)) (stroke (width 0) (type default)) (uuid "3f73589b-3b71-5f2b-afe5-9a5ee8715ddd"))
+(label "PANEL+" (at 264.16 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df937f45-e398-5253-82e5-71e184fa1d70"))
+(wire (pts (xy 266.70 139.70) (xy 264.16 139.70)) (stroke (width 0) (type default)) (uuid "71aecd7e-3ab0-5fb4-bae0-d5957d3622d8"))
+(symbol (lib_id "power:GND") (at 264.16 139.70 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "9d64e69a-2c13-549a-b16b-a59cd791766c")
+  (property "Reference" "#PWR018" (at 264.16 134.70 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 259.16 139.70 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR018") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x04") (at 304.80 137.16 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "35956a0a-0be8-5e24-b3d0-b2ba75d57f07")
+  (property "Reference" "J3" (at 304.80 130.62 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "OUT" (at 304.80 146.64 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical" (at 304.80 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 304.80 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "JST XH socket, 4 pins, upright" (at 304.80 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "B4B-XH-A" (at 304.80 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "J3") (unit 1)))))
+(wire (pts (xy 299.72 134.62) (xy 297.18 134.62)) (stroke (width 0) (type default)) (uuid "f9d7b423-f19f-5af8-a0be-27a3eb8e0ccd"))
+(label "OUT_PWR" (at 297.18 134.62 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8e8401b4-258a-5841-9dda-f0d25e147a5d"))
+(no_connect (at 299.72 137.16) (uuid "cac41594-92bc-5a86-a927-a20fae007d65"))
+(no_connect (at 299.72 139.70) (uuid "79b113d4-1da4-5665-994b-9c5095f33e84"))
+(wire (pts (xy 299.72 142.24) (xy 297.18 142.24)) (stroke (width 0) (type default)) (uuid "04cb9eb4-d9a7-56f8-bc15-eee8457e337f"))
+(symbol (lib_id "power:GND") (at 297.18 142.24 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "33735696-d4b4-59e3-badd-d2697bf86c7e")
+  (property "Reference" "#PWR019" (at 297.18 137.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 292.18 142.24 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR019") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 20.32 182.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "44fb529e-de31-59d7-9feb-26afc3df220e")
+  (property "Reference" "#FLG01" (at 20.32 177.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "PWR_FLAG" (at 20.32 187.88 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#FLG01") (unit 1)))))
+(wire (pts (xy 20.32 182.88) (xy 20.32 185.42)) (stroke (width 0) (type default)) (uuid "8cbcebd7-7964-5c2b-9ec2-ef5c9277c7b0"))
+(symbol (lib_id "power:GND") (at 20.32 185.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "a179f79a-a17b-5e57-a93d-917a02fd09e9")
+  (property "Reference" "#PWR020" (at 20.32 180.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 20.32 189.62 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "wind_charger" (path "/152dc7ef-477b-581a-b591-69395588bf27" (reference "#PWR020") (unit 1)))))
+(text "PROTOTYPE. This board has not been made or tested. Someone qualified must review it before it is ordered.\nNo mains voltage on this board.\nThe motor's voltage follows the wind: 0.3 V in a breeze, up to about 20 V in a storm. F1 and D1 keep it below 5.1 V at the chip.\nC6 and C7 fill slowly. At 4.8 V, Q1 passes the charge on to the sensor in a burst, until 4.5 V are left." (exclude_from_sim no) (at 35.32 177.88 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "0a4a58d2-c291-5637-8ccf-9ba2fba10356"))
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no))

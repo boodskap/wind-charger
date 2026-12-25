@@ -1,0 +1,16 @@
+partdown 3
+part "DC motor" {
+  bought
+  designation "RF-500TB-12560, 32 mm, 2 mm shaft"
+  color "#b9bec4"
+  mass 45 g
+  // rough: from sellers' figures: can 32 x 19.4 mm, 24.7 mm over both bearing bosses, 8.5 mm of shaft. z = 0 is the flat front
+  sketch side_plan on xz { half = polygon([[0, 0], [15 mm, 0], [16 mm, -1 mm], [16 mm, -19.4 mm], [5 mm, -19.4 mm], [5 mm, -22 mm], [0, -22 mm]]) }
+  can = revolve(side_plan, axis: y)
+  sketch boss_plan on xy { boss = circle(d: 8 mm) }
+  boss = extrude(boss_plan, 2.7 mm)
+  sketch shaft_plan on xy(2.7 mm) { shaft = circle(d: 2 mm) }
+  shaft = extrude(shaft_plan, 8.5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame shaft_foot = place(origin: [0, 0, 3.2 mm], z: [0, 0, 1])
+}

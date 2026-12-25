@@ -1,0 +1,10 @@
+partdown 3
+part "Wide washer" {
+  bought
+  designation "M8 washer, 24 mm wide, 2 mm (DIN 9021), A2 stainless"
+  color "#c4c9cf"
+  mass 6 g
+  sketch ring_plan on xy { ring = circle(d: 24 mm) - circle(d: 8.4 mm) }
+  ring = extrude(ring_plan, 2 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

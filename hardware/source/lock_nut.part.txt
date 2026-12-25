@@ -1,0 +1,10 @@
+partdown 3
+part "Locking nut" {
+  bought
+  designation "M8 locking nut with nylon ring (DIN 985), A2 stainless"
+  color "#c4c9cf"
+  mass 6 g
+  sketch nut_plan on xy { nut = ngon(6, across: 13 mm) - circle(d: 8 mm) }
+  nut = extrude(nut_plan, 8 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

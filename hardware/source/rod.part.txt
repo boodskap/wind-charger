@@ -1,0 +1,12 @@
+partdown 3
+part "Threaded rod" {
+  bought
+  designation "M8 threaded rod, A2-70 stainless, cut to 240 mm"
+  color "#c4c9cf"
+  mass 77 g
+  param length = 240 mm in 150..320 mm "Length"
+  // rough: drawn without its thread
+  sketch rod_plan on xy { rod = circle(d: 7.9 mm) }
+  rod = extrude(rod_plan, length)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,12 @@
+partdown 3
+part "Bearing spacer" {
+  material "PETG"
+  color "#2f8f8a"
+  made by print(walls: 4, infill: 100)
+  // why: 0.2 mm longer than the gap between the shoulders, so that the nuts never squeeze the bearings
+  param length = 30.2 mm in 29..32 mm "Length"
+  sketch ring_plan on xy { ring = circle(d: 12 mm) - circle(d: 8.4 mm) }
+  ring = extrude(ring_plan, length)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(ring.bottom, at: [0, 5 mm])
+}

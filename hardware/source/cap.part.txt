@@ -1,0 +1,29 @@
+partdown 3
+part "Top disc" {
+  use stage = part("stage.part")
+  material "ASA" (density: 1070 kg/m3)
+  color "#e07a3f"
+  made by print(walls: 4, infill: 100)
+  let thick = 4.6 mm
+  let slot_w = stage.blade + 0.4 mm
+  let reach = stage.rotor_r - 3 mm
+  let inner = 7.5 mm
+  let mid = (reach - inner) / 2
+  let arc_r = (reach + inner) / 2
+
+  // Closes the top of the rotor and holds the uppermost blades
+  sketch disc_plan on xy { disc_shape = circle(r: stage.rotor_r) }
+  plate = extrude(disc_plan, thick)
+  sketch groove_plan on xy(2 mm) {
+    wide = circle(r: arc_r + 0.2 mm, center: [mid, 0]) - circle(r: arc_r - slot_w + 0.2 mm, center: [mid, 0])
+    side = rect(200 mm, 100.2 mm, center: [0, 49.9 mm])
+    one_slot = wide & side
+    slots = turn(spin(one_slot, count: 2), -30 deg) - circle(r: 8 mm)
+  }
+  grooves = cut(groove_plan, depth: 2 mm)
+  bore = hole(plate.top, at: [0, 0], d: stage.bore_d)
+  rim = chamfer(edges(plate.top, plate.sides), 1 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame head = place(origin: [0, 0, thick], z: [0, 0, 1])
+  frame print_bed = place(plate.bottom, at: [0, 20 mm])
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "Rain skirt" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#c9c4b6"
+  made by print(walls: 4, infill: 100)
+  // Turns with the rotor and keeps rain out of the upper bearing. Drawn as it sits: z = 0 is its top
+  sketch skirt_plan on xz { half = polygon([[0, 0], [22 mm, 0], [22 mm, -26 mm], [19 mm, -26 mm], [19 mm, -4 mm], [12.8 mm, -4 mm], [12.8 mm, -3 mm], [0, -3 mm]]) }
+  skirt = revolve(skirt_plan, axis: y)
+  bore = hole(skirt.top, at: [0, 0], d: 8.4 mm)
+  frame head = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame under = place(origin: [0, 0, -3 mm], z: [0, 0, 1])
+  frame print_bed = place(skirt.top, at: [0, 15 mm])
+}

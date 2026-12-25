@@ -1,0 +1,304 @@
+{
+ "model": "model.json",
+ "out": ".",
+ "looks": {
+  "stage_*": "orange",
+  "top_disc": "orange",
+  "rain_skirt": "grey",
+  "motor_clamp": "teal",
+  "drive_cup": "teal",
+  "motor_hub": "teal",
+  "motor": "metal",
+  "board": "board",
+  "rod": "steel",
+  "upper": "steel",
+  "lower": "steel",
+  "washer_*": "metal",
+  "*nut*": "metal",
+  "bearing_spacer": "teal",
+  "pole": "steel"
+ },
+ "cutaway": {
+  "view": [
+   0.08,
+   -1,
+   0.12
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "hide": [],
+  "cut": [
+   "mast",
+   "rain_skirt",
+   "upper",
+   "lower",
+   "bearing_spacer",
+   "drive_cup",
+   "motor_hub",
+   "motor_clamp",
+   "pole"
+  ],
+  "labels": {
+   "stage_d": [
+    "Rotor, six stages",
+    "turns in wind from any side",
+    "l"
+   ],
+   "rain_skirt": [
+    "Rain skirt",
+    "covers the upper bearing",
+    "l"
+   ],
+   "drive_cup": [
+    "Drive cup and hub",
+    "turn the motor's shaft",
+    "l"
+   ],
+   "motor_clamp": [
+    "Motor clamp",
+    "holds the motor and the board",
+    "l"
+   ],
+   "pole": [
+    "Pole",
+    "1 inch steel pipe",
+    "l"
+   ],
+   "rod": [
+    "M8 steel rod",
+    "carries the whole rotor",
+    "r"
+   ],
+   "upper": [
+    "Two ball bearings",
+    "608ZZ",
+    "r"
+   ],
+   "motor": [
+    "Standard DC motor",
+    "makes the current",
+    "r"
+   ],
+   "board": [
+    "Booster board",
+    "boosts 0.3 V or more to 5 V",
+    "r"
+   ],
+   "mast": [
+    "Mast",
+    "one solid print",
+    "r"
+   ]
+  }
+ },
+ "exploded": {
+  "view": [
+   0.2,
+   -1,
+   0.25
+  ],
+  "gap": 7,
+  "hide": [
+   "pole"
+  ],
+  "shift": {
+   "top_nut": [
+    0,
+    0,
+    58.2
+   ],
+   "washer_top": [
+    0,
+    0,
+    48.2
+   ],
+   "top_disc": [
+    0,
+    0,
+    32.2
+   ],
+   "rain_skirt": [
+    0,
+    0,
+    -23.2
+   ],
+   "washer_under": [
+    0,
+    0,
+    -62.2
+   ],
+   "hub_nut": [
+    0,
+    0,
+    -74.2
+   ],
+   "mast": [
+    0,
+    0,
+    -95
+   ],
+   "upper": [
+    105,
+    0,
+    -84.2
+   ],
+   "bearing_spacer": [
+    105,
+    0,
+    -94.2
+   ],
+   "lower": [
+    105,
+    0,
+    -105
+   ],
+   "end_nut": [
+    105,
+    0,
+    -115.8
+   ],
+   "cup_nut": [
+    105,
+    0,
+    -125.8
+   ],
+   "drive_cup": [
+    105,
+    0,
+    -141.8
+   ],
+   "motor_hub": [
+    105,
+    0,
+    -154.9
+   ],
+   "motor": [
+    105,
+    0,
+    -171.9
+   ],
+   "motor_clamp": [
+    105,
+    0,
+    -183.8
+   ],
+   "board": [
+    105,
+    0,
+    -195.4
+   ],
+   "rod": [
+    105,
+    0,
+    0
+   ]
+  },
+  "rows": [
+   [
+    "top_nut",
+    "washer_top",
+    "top_disc",
+    "rain_skirt",
+    "washer_under",
+    "hub_nut",
+    "mast",
+    "upper",
+    "bearing_spacer",
+    "lower",
+    "end_nut",
+    "cup_nut",
+    "drive_cup",
+    "motor_hub",
+    "motor",
+    "motor_clamp",
+    "board",
+    "rod",
+    "stage_a",
+    "stage_b",
+    "stage_c",
+    "stage_d",
+    "stage_e",
+    "stage_f"
+   ]
+  ],
+  "labels": {
+   "top_nut": [
+    "Top locking nut",
+    "M8, with a washer",
+    "l"
+   ],
+   "top_disc": [
+    "Top disc",
+    "printed solid",
+    "l"
+   ],
+   "stage_d": [
+    "Six rotor stages",
+    "printed solid and bonded",
+    "l"
+   ],
+   "rain_skirt": [
+    "Rain skirt",
+    "printed",
+    "l"
+   ],
+   "hub_nut": [
+    "Lower locking nut",
+    "with a washer",
+    "l"
+   ],
+   "mast": [
+    "Mast",
+    "printed solid",
+    "l"
+   ],
+   "rod": [
+    "M8 threaded rod",
+    "240 mm, stainless",
+    "r"
+   ],
+   "upper": [
+    "Two ball bearings",
+    "608ZZ",
+    "r"
+   ],
+   "bearing_spacer": [
+    "Bearing spacer",
+    "printed",
+    "r"
+   ],
+   "end_nut": [
+    "Third locking nut",
+    "holds the bearings",
+    "r"
+   ],
+   "cup_nut": [
+    "Plain nut",
+    "turns the drive cup",
+    "r"
+   ],
+   "drive_cup": [
+    "Drive cup, motor hub",
+    "printed"
+   ],
+   "motor": [
+    "DC motor",
+    "RF-500TB type, 32 mm",
+    "r"
+   ],
+   "motor_clamp": [
+    "Motor clamp",
+    "printed",
+    "r"
+   ],
+   "board": [
+    "Booster board",
+    "26 × 48 mm",
+    "r"
+   ]
+  }
+ }
+}

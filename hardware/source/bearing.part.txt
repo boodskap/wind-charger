@@ -1,0 +1,10 @@
+partdown 3
+part "Ball bearing" {
+  bought
+  designation "608ZZ, 8 x 22 x 7 mm"
+  color "#9aa2ab"
+  mass 12 g
+  sketch ring_plan on xy { ring = circle(d: 22 mm) - circle(d: 8 mm) }
+  ring = extrude(ring_plan, 7 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,308 @@
+{
+ "title": "Build it",
+ "about": "Print, buy and put it together",
+ "show": "build",
+ "format": "4.159",
+ "buy": [
+  {
+   "name": "{material} filament",
+   "parts": [
+    "stage.part",
+    "cap.part",
+    "drip_cap.part",
+    "mast.part",
+    "motor_clamp.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}",
+   "inputs": [
+    "material = ASA"
+   ]
+  },
+  {
+   "name": "{material} filament",
+   "parts": [
+    "drive_cup.part",
+    "motor_hub.part",
+    "bearing_spacer.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "Two-part epoxy, thin, slow setting",
+   "note": "Bonds the rotor stages. 30 minutes or slower gives time to line them up"
+  },
+  {
+   "name": "M2.5 × 16 mm self-tapping pan head screws, stainless",
+   "count": 2
+  },
+  {
+   "name": "M4 × 70 mm bolt, 2 washers and locking nut, stainless",
+   "count": 1
+  },
+  {
+   "name": "Two-wire outdoor cable, up to 5 m",
+   "count": 1
+  },
+  {
+   "name": "JST XH plugs with wires: one 4-pin, one 2-pin",
+   "count": 1
+  },
+  {
+   "name": "Soft foam, 3 mm and 10 mm thick",
+   "note": "A ring behind the motor and a pad behind the board"
+  },
+  {
+   "name": "Neutral-cure silicone, light machine oil, clear circuit board lacquer"
+  }
+ ],
+ "tools": [
+  "Two 13 mm spanners",
+  "13 mm socket with 200 mm of extension",
+  "Small screwdriver",
+  "Multimeter",
+  "Drill with 4.5 mm bit",
+  "Luggage scale",
+  "Eye protection"
+ ],
+ "inputs": [
+  "stage_a.pitch = 25 mm"
+ ],
+ "steps": [
+  {
+   "title": "Press in the bearings and spacer",
+   "note": "Wash the grease out of the bearings first and add a drop of light oil.\nUpper bearing from above. Then from below: the printed spacer, then the lower bearing, up to its shoulder.",
+   "moves": [
+    {
+     "add": "upper",
+     "on": "mast",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "bearing_spacer",
+     "on": "upper",
+     "from": "-z"
+    },
+    {
+     "add": "lower",
+     "on": "mast",
+     "from": "-z",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "Put a locking nut on the rod",
+   "note": "Its lower side sits 60 mm from the rod's lower end. Then add a wide washer and the rain skirt, open side down.",
+   "moves": [
+    {
+     "add": "hub_nut",
+     "on": "rod",
+     "from": "+z",
+     "by": "screw",
+     "with": "wrench"
+    },
+    {
+     "add": "washer_under",
+     "on": "hub_nut",
+     "from": "+z"
+    },
+    {
+     "add": "rain_skirt",
+     "on": "washer_under",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Stack and bond the rotor",
+   "note": "Put thin epoxy in the grooves, then lower the next stage's disc over the blade tops.\nEach stage turns itself 30° by its grooves. The top disc goes last.\nWithout the glue the blades can break in strong wind.",
+   "moves": [
+    {
+     "add": "stage_a",
+     "on": "rain_skirt",
+     "from": "+z"
+    },
+    {
+     "add": "stage_b",
+     "on": "stage_a",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "stage_c",
+     "on": "stage_b",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "stage_d",
+     "on": "stage_c",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "stage_e",
+     "on": "stage_d",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "stage_f",
+     "on": "stage_e",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "top_disc",
+     "on": "stage_f",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Clamp the rotor",
+   "note": "Tighten until no stage can turn on the rod. Let the glue set for a day, then tighten once more.",
+   "moves": [
+    {
+     "add": "washer_top",
+     "on": "top_disc",
+     "from": "+z"
+    },
+    {
+     "add": "top_nut",
+     "on": "washer_top",
+     "from": "+z",
+     "by": "screw",
+     "with": "wrench"
+    }
+   ]
+  },
+  {
+   "title": "Pull-test the finished rotor",
+   "note": "Do it near the floor, wear eye protection and stand to the side.\nHold the rod. With a wide strap round the middle of a blade, pull straight out with 20 kg. Do all twelve blades.\nThrow the rotor away if it cracks, creaks or turns white.",
+   "show": [
+    "stage_a",
+    "stage_b",
+    "stage_c",
+    "stage_d",
+    "stage_e",
+    "stage_f"
+   ]
+  },
+  {
+   "title": "Put the rod through the mast",
+   "note": "From above, through both bearings and the spacer.\nScrew the locking nut on from below until the play is gone and the rotor still spins freely.\nThen pull the rotor up hard: it must not come out.",
+   "moves": [
+    {
+     "add": "rod",
+     "on": "upper",
+     "from": "+z"
+    },
+    {
+     "add": "end_nut",
+     "on": "rod",
+     "from": "-z",
+     "by": "screw",
+     "with": "wrench"
+    }
+   ]
+  },
+  {
+   "title": "Balance the rotor",
+   "note": "Hold the mast level, so that the rotor can turn like a wheel.\nIf the same side always swings to the bottom, bond a little epoxy or a small washer under the opposite edge of the top disc. Repeat until it stays wherever you leave it.\nAn unbalanced rotor shakes its pole.",
+   "show": [
+    "stage_f",
+    "top_disc"
+   ]
+  },
+  {
+   "title": "Add the drive cup",
+   "note": "Screw the plain nut on, tight against the locking nut.\nPress the cup over it with a little epoxy, slot facing down. Keep glue off the bearing.",
+   "moves": [
+    {
+     "add": "cup_nut",
+     "on": "rod",
+     "from": "-z",
+     "by": "screw",
+     "with": "wrench"
+    },
+    {
+     "add": "drive_cup",
+     "on": "cup_nut",
+     "from": "-z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Fit the motor",
+   "note": "Solder 15 cm of thin wire to each motor tab. Press the hub on the shaft.\nPush the motor up into the mast and turn it until the hub drops into the cup's slot.",
+   "moves": [
+    {
+     "add": "motor_hub",
+     "on": "motor",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "motor",
+     "on": "mast",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Find the motor's plus wire",
+   "note": "Turn the rotor anticlockwise, seen from above, with a meter on the two wires.\nMark the wire that is plus. Solder it to + on the board, the other to −.\nThen coat the board with lacquer, but not its sockets.",
+   "show": [
+    "motor",
+    "board"
+   ]
+  },
+  {
+   "title": "Clamp the motor",
+   "note": "Lead the wires through the ring. Put a 3 mm foam ring behind the motor, press the clamp up and put in the two M2.5 screws from outside.",
+   "moves": [
+    {
+     "add": "motor_clamp",
+     "on": "motor",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Hang the board in the mast",
+   "note": "Its upper edge goes into the clamp's slot, parts toward the cable hole.\nPut a foam pad behind its lower half.\nPlug in the cable, lead it out through the hole, and seal the hole with silicone.",
+   "moves": [
+    {
+     "add": "board",
+     "on": "motor_clamp",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Bolt it on the pole",
+   "note": "Let as little pipe as you can stand free: 0.5 m is good, 1.5 m is the most.\nDrill through mast and pipe together, 4.5 mm, and put the M4 bolt through.\nNever above people or paths, never near power lines, and not as the highest metal on a roof.",
+   "moves": [
+    {
+     "add": "pole",
+     "on": "mast",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Plug it into the sensor",
+   "note": "The cable goes into the sensor's SOLAR socket, plus to plus.\nThe solar panel's plug can go into PANEL on the wind board.\nTake the rotor in before storms of 120 km/h or more.",
+   "show": [
+    "mast"
+   ]
+  }
+ ]
+}

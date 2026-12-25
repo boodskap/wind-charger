@@ -1,0 +1,16 @@
+partdown 3
+part "Drive cup" {
+  material "PETG"
+  color "#2f8f8a"
+  made by print(walls: 4, infill: 100)
+  // Sits on the lower end of the rod, on a nut glued into its pocket. z = 0 is its top
+  sketch body_plan on xy { round_body = circle(d: 21 mm) }
+  body = extrude(body_plan, 16.5 mm, down: true)
+  sketch nut_plan on body.top { nut = ngon(6, across: 13.2 mm) }
+  nut_pocket = cut(nut_plan, depth: 8 mm)
+  // why: 0.35 mm of air on each side lets the rod and the motor stand slightly out of line
+  sketch slot_plan on body.bottom { way = rect(30 mm, 5.5 mm) }
+  drive_slot = cut(slot_plan, depth: 6 mm)
+  frame head = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(body.bottom, at: [0, 6 mm])
+}
