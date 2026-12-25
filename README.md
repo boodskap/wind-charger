@@ -26,7 +26,7 @@ One of our sensors needs about **0.5 mW** all day long (3 mAh a day, by calculat
 
 ## Contents
 
-[How it fits together](#how-it-fits-together) · [How it works](#how-it-works) · [Parts and cost](#parts-and-cost) · [Printing](#printing) · [Wiring](#wiring) · [Circuit board](#circuit-board) · [Try the motor first](#try-the-motor-first) · [Assembly](#assembly) · [Where to put it](#where-to-put-it) · [Safety](#safety) · [What was checked](#what-was-checked) · [To make this a product](#to-make-this-a-product)
+[How it fits together](#how-it-fits-together) · [How it works](#how-it-works) · [Parts and cost](#parts-and-cost) · [Printing](#printing) · [Wiring](#wiring) · [Circuit board](#circuit-board) · [Try the motor first](#try-the-motor-first) · [Assembly](#assembly) · [Where to put it](#where-to-put-it) · [Safety](#safety) · [What was checked](#what-was-checked) · [Packaging](#packaging) · [To make this a product](#to-make-this-a-product)
 
 ## How it fits together
 
@@ -191,6 +191,12 @@ All of this is calculation and simulation, with ASA at 60 °C. Nothing was teste
 | Circuit board | Electrical and design rule checks pass without errors or warnings |
 
 The rotor's top speed is a guess: we took the blade tips to move at 1.3 times the wind. Not checked: years of shaking, sunlight on the plastic, glue, screws, ice, salt air, and the life of the motor's brushes. The rotor check is in [`hardware/strength`](hardware/strength).
+
+## Packaging
+
+![The open box from above, with the plug-in windmill and its parts in their thermocol pockets](docs/images/packaging_open.png)
+
+A snug cardboard box, 190 x 190 x 435 mm inside, with pockets cut from flat thermocol (EPS) sheets. [`packaging`](packaging) has the cutting files, full-size paper patterns and a packing guide. It is a design: nothing has been cut or drop-tested yet.
 
 ## To make this a product
 
