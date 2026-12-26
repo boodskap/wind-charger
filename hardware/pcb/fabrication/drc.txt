@@ -1,5 +1,5 @@
-** Drc report for wind_charger.kicad_pcb **
-** Created on 2026-12-25T18:45:55+0000 **
+** Drc report for universal_charger.kicad_pcb **
+** Created on 2026-12-26T00:57:08+0000 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **

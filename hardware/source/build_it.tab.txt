@@ -47,15 +47,21 @@
    "count": 1
   },
   {
-   "name": "JST XH plugs with wires: one 4-pin, one 2-pin",
+   "name": "JST XH 4-pin plug with wires",
+   "count": 1,
+   "note": "For the end of the cable at the sensor. It goes into MOTOR on the charger board"
+  },
+  {
+   "name": "Soft foam, 3 mm thick",
+   "note": "A ring behind the motor"
+  },
+  {
+   "name": "Neutral-cure silicone, light machine oil, heat-shrink tube, small cable tie"
+  },
+  {
+   "name": "Universal charger board",
+   "note": "Goes into the sensor, not into the mast. Its files are in the repository under hardware/pcb",
    "count": 1
-  },
-  {
-   "name": "Soft foam, 3 mm and 10 mm thick",
-   "note": "A ring behind the motor and a pad behind the board"
-  },
-  {
-   "name": "Neutral-cure silicone, light machine oil, clear circuit board lacquer"
   }
  ],
  "tools": [
@@ -258,10 +264,9 @@
   },
   {
    "title": "Find the motor's plus wire",
-   "note": "Turn the rotor anticlockwise, seen from above, with a meter on the two wires.\nMark the wire that is plus. Solder it to + on the board, the other to −.\nThen coat the board with lacquer, but not its sockets.",
+   "note": "Turn the rotor anticlockwise, seen from above, with a meter on the two wires.\nMark the wire that is plus.",
    "show": [
-    "motor",
-    "board"
+    "motor"
    ]
   },
   {
@@ -276,14 +281,11 @@
    ]
   },
   {
-   "title": "Hang the board in the mast",
-   "note": "Its upper edge goes into the clamp's slot, parts toward the cable hole.\nPut a foam pad behind its lower half.\nPlug in the cable, lead it out through the hole, and seal the hole with silicone.",
-   "moves": [
-    {
-     "add": "board",
-     "on": "motor_clamp",
-     "from": "-z"
-    }
+   "title": "Join the cable",
+   "note": "Lead the outdoor cable in through the hole in the mast. Put a cable tie round it inside, so that it can't be pulled out.\nSolder it to the motor's wires and cover each joint with heat-shrink tube. Use the cable's red or marked wire for plus.\nSeal the hole with silicone.",
+   "show": [
+    "mast",
+    "motor_clamp"
    ]
   },
   {
@@ -298,8 +300,8 @@
    ]
   },
   {
-   "title": "Plug it into the sensor",
-   "note": "The cable goes into the sensor's SOLAR socket, plus to plus.\nThe solar panel's plug can go into PANEL on the wind board.\nTake the rotor in before storms of 120 km/h or more.",
+   "title": "Connect it to the sensor",
+   "note": "The charger board sits under the roof of the sensor's hood. The cable goes into its MOTOR socket, plus to plus.\nThe solar panel, the battery and the heat switch go to the same board.\nNever connect the motor to the battery or straight to the sensor.\nTake the rotor in before storms of 120 km/h or more.",
    "show": [
     "mast"
    ]

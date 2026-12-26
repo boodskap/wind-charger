@@ -1,5 +1,61 @@
 {
- "case": "mast_turned.step",
- "z": -5.8,
- "gap": 0.8
+ "case": "hood_turned.step",
+ "z": -37.4,
+ "ignore": [
+  "Controller and LoRa radio"
+ ],
+ "add": [
+  {
+   "name": "Sunshade nut",
+   "box": [
+    5.9,
+    5.9,
+    2
+   ],
+   "at": [
+    -27,
+    -14.5,
+    -39.4
+   ]
+  },
+  {
+   "name": "Sunshade nut",
+   "box": [
+    5.9,
+    5.9,
+    2
+   ],
+   "at": [
+    -27,
+    14.5,
+    -39.4
+   ]
+  },
+  {
+   "name": "Sunshade nut",
+   "box": [
+    5.9,
+    5.9,
+    2
+   ],
+   "at": [
+    27,
+    -14.5,
+    -39.4
+   ]
+  },
+  {
+   "name": "Sunshade nut",
+   "box": [
+    5.9,
+    5.9,
+    2
+   ],
+   "at": [
+    27,
+    14.5,
+    -39.4
+   ]
+  }
+ ]
 }

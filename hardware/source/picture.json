@@ -9,7 +9,6 @@
   "drive_cup": "teal",
   "motor_hub": "teal",
   "motor": "metal",
-  "board": "board",
   "rod": "steel",
   "upper": "steel",
   "lower": "steel",
@@ -59,7 +58,7 @@
    ],
    "motor_clamp": [
     "Motor clamp",
-    "holds the motor and the board",
+    "holds the motor",
     "l"
    ],
    "pole": [
@@ -80,11 +79,6 @@
    "motor": [
     "Standard DC motor",
     "makes the current",
-    "r"
-   ],
-   "board": [
-    "Booster board",
-    "boosts 0.3 V or more to 5 V",
     "r"
    ],
    "mast": [
@@ -185,11 +179,6 @@
     0,
     -183.8
    ],
-   "board": [
-    105,
-    0,
-    -195.4
-   ],
    "rod": [
     105,
     0,
@@ -214,7 +203,6 @@
     "motor_hub",
     "motor",
     "motor_clamp",
-    "board",
     "rod",
     "stage_a",
     "stage_b",
@@ -292,11 +280,6 @@
    "motor_clamp": [
     "Motor clamp",
     "printed",
-    "r"
-   ],
-   "board": [
-    "Booster board",
-    "26 × 48 mm",
     "r"
    ]
   }

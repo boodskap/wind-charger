@@ -23,7 +23,6 @@ assembly "Plug-in wind charger" {
   use motor_hub = part("motor_hub.part")
   use motor = part("motor.part")
   use motor_clamp = part("motor_clamp.part")
-  use board = part("board.part")
   use pole = part("pole.part")
 
   // The wind turns the rod with all that is clamped on it, anticlockwise seen from above
@@ -53,6 +52,5 @@ assembly "Plug-in wind charger" {
   joint motor_in = fixed(mast.motor_seat, motor.seat, same_way: true)
   joint hub_turns = revolute(motor.shaft_foot, motor_hub.foot, same_way: true, follows: spin, ratio: 1)
   joint clamp_in = fixed(mast.clamp_seat, motor_clamp.head, same_way: true)
-  joint board_in = fixed(mast.board_seat, board.head, same_way: true, offset_a: place(origin: [0, 0, 3.6 mm], z: [0, 0, 1]))
   joint pole_in = fixed(mast.pole_end, pole.head, same_way: true)
 }

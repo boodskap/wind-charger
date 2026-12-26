@@ -10,9 +10,6 @@ part "Motor clamp" {
   // Pilots for two M2.5 x 8 screws through the wall of the mast
   sketch pilot_plan on yz { pilots = circle(d: 2.1 mm, center: [0, -4 mm]) }
   pilots = cut(pilot_plan)
-  // Slot that holds the top edge of the circuit board, 5 mm in front of the middle
-  sketch board_plan on ring.bottom { edge = rect(27 mm, 1.9 mm, center: [0, 5 mm]) }
-  board_slot = cut(board_plan, depth: 2 mm)
   frame head = place(origin: [0, 0, 0], z: [0, 0, 1])
   frame print_bed = place(ring.top, at: [0, 12 mm])
 }

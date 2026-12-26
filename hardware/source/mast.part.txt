@@ -8,7 +8,7 @@ part "Mast" {
   param bearing_d = 22.15 mm in 21.9..22.5 mm "Seat for the 22 mm bearings"
   param motor_d = 32.6 mm in 24..34 mm "Hole for the motor"
   param pipe = 34.4 mm in 33..36 mm "Hole for the pole"
-  param bay = 58 mm in 50..80 mm "Room for the circuit board"
+  param bay = 58 mm in 50..80 mm "Room for the cable joint"
   let shoulder = -77.3 mm
   let clamp_top = shoulder - 19.9 mm
   let bay_end = clamp_top - 8 mm - bay
@@ -16,7 +16,7 @@ part "Mast" {
   // why: a wall of 3.8 mm tore where the pole ends in the storm test
   let r_out = pipe / 2 + 10.3 mm
 
-  // why: slim under the rain skirt, thick at the lower bearing, where it tore in the storm test. Then wide enough for the motor, the board and the pole
+  // why: slim under the rain skirt, thick at the lower bearing, where it tore in the storm test. Then wide enough for the motor, the cable joint and the pole
   sketch body_plan on xz { half = polygon([[0, 0], [15.5 mm, 0], [16 mm, -15 mm], [21.5 mm, -34 mm], [21.5 mm, -56 mm], [25 mm, -88 mm], [25 mm, bay_end + 28 mm], [r_out, bay_end + 13 mm], [r_out, bottom], [0, bottom]]) }
   body = revolve(body_plan, axis: y)
   // why: each bearing sits against a shoulder, one from above and one from below, so that the rotor can neither drop nor lift out
@@ -28,7 +28,7 @@ part "Mast" {
   // Two screws that hold the motor clamp
   sketch clamp_plan on yz { screws = circle(d: 2.9 mm, center: [0, clamp_top - 4 mm]) }
   clamp_screws = cut(clamp_plan)
-  // Way out for the two cables, on the back. The slope lets rain run off
+  // Way out for the cable, on the back. The slope lets rain run off
   frame cable_side = place(origin: [0, r_out, bay_end + 28 mm], z: [0, 1, 0], x: [1, 0, 0])
   sketch cable_plan on cable_side { way = slot(from: [-4 mm, 0], to: [4 mm, 0], width: 6.5 mm) }
   cable_way = cut(cable_plan, depth: 14 mm)
@@ -39,7 +39,6 @@ part "Mast" {
   frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
   frame motor_seat = place(origin: [0, 0, shoulder], z: [0, 0, 1])
   frame clamp_seat = place(origin: [0, 0, clamp_top], z: [0, 0, 1])
-  frame board_seat = place(origin: [0, -4.2 mm, clamp_top - 10 mm], z: [0, 0, 1])
   frame pole_end = place(origin: [0, 0, bay_end], z: [0, 0, 1])
   frame print_bed = place(origin: [0, 0, bottom], z: [0, 0, -1])
 }
