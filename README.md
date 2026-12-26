@@ -120,6 +120,8 @@ The board is 31 × 36.4 mm. It is stuck under the roof of the sensor's hood with
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. **It charges a lithium cell directly, so someone who knows lithium charging must review it before you order it.**
 
+**Try its shape on paper first.** Print the [paper template](hardware/pcb/fabrication/universal_charger_paper_template.pdf) on A4 at 100 % ("Actual size"), check its rulers, stick it on card, cut it out and lay it in the printed case. It shows the outline, the screw holes and the height, not the circuit.
+
 **Will it fit?** We put the board into the 3D models of 18 solar sensors that have a circuit board:
 
 | Sensors | |
