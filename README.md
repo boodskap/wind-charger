@@ -4,6 +4,10 @@ A small plug-in windmill that helps to keep a LoRa sensor's battery charged. A s
 
 <img src="docs/images/hero.png" alt="The wind charger: an orange rotor of six stacked stages on a white mast, on a steel pole" width="420">
 
+![Both sides of the circuit board](docs/images/pcb.png)
+
+![The circuit board at an angle](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a proof of concept. It has been designed, calculated and simulated on a computer only. Nothing has been printed, wired or tried in wind. Have someone qualified check the design, the mounting and the circuit before you put it up. Never mount it above a place where people walk, sit or park. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
 
@@ -109,9 +113,7 @@ The sensor's own SOLAR and HEAT SW sockets stay empty.
 
 ## Circuit board
 
-![Both sides of the circuit board](docs/images/pcb.png)
-
-![The circuit board at an angle](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#wind-charger).
 
 The board is 31 × 36.4 mm. It is stuck under the roof of the sensor's hood with its parts hanging down, so the case keeps its size.
 
